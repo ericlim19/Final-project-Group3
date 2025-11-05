@@ -1,0 +1,22 @@
+:root {
+  --primary-color: #ff7b1a;
+  --bg-color: #fffaf5;
+  --text-dark: #333;
+  --border-radius: 15px;
+  --font-family: "Poppins", sans-serif;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--bg-color);
+  color: var(--text-dark);
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  color: #fff;
+  border-radius: var(--border-radius);
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+}
